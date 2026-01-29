@@ -1,10 +1,12 @@
 import { ProfilePicture } from './styles'
 
-const Avatar = () => (
-  <ProfilePicture
-    src="https://github.com/schorchi-GH.png"
-    alt="Schorchi's photo"
-  />
-)
+const Avatar = () => {
+  return (
+    <ProfilePicture
+      src="https://github.com/ClauForte-jpg.png"
+      alt="Foto de perfil"
+    />
+  )
+}
 
 export default Avatar

@@ -6,10 +6,12 @@ const About = () => (
   <section>
     <Title fontSize={16}>About me</Title>
     <Paragraph type="principal">
-      Eu ea laboris occaecat ea laboris fugiat culpa dolore enim fugiat officia.
-      Nulla sit culpa Lorem culpa. Proident nulla enim incididunt voluptate sit
-      eu deserunt. Eu id elit ut sunt ut ex. Duis cupidatat consequat sit sit
-      Lorem id aliqua Lorem ipsum sint ex.
+      Full Stack Developer in training, with a strong foundation in Python and
+      currently specializing in building modern interfaces with React and
+      TypeScript. I am passionate about transforming complex logic into fluid
+      user experiences and writing clean, maintainable code. My goal is to
+      bridge the gap between robust back-end systems and intuitive front-end
+      designs while constantly evolving with the latest industry standards.
     </Paragraph>
     <GithubSection>
       <img src="https://github-readme-stats.vercel.app/api?username=schorchi-GH&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
